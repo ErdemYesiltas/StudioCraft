@@ -49,6 +49,7 @@ impl Tool {
             ToolKind::Craft(id) if id == "craft-anything" => "Web dosya inceleyicisi",
             ToolKind::Craft(id) if id == "spine-studio" => "Pixi Editor’dan taşınan 2B iskelet editörü",
             ToolKind::Craft(id) if id == "bitmapfontcraft" => "Fonttan bitmap font üreten editör",
+            ToolKind::Craft(id) if id == "translationcraft" => "i18next çeviri editörü",
             ToolKind::Craft(_) => "Craft editörü",
         }
     }

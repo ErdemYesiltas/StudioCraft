@@ -23,6 +23,9 @@ node "$SPINE_STUDIO_DIR/build.mjs" "$SPINE_ASSETS"
 BITMAPFONTCRAFT_DIR="${BITMAPFONTCRAFT_PATH:-$PWD/../../FontsCraft}"
 BITMAPFONTCRAFT_VERSION="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$BITMAPFONTCRAFT_DIR/Info.plist")"
 node "$BITMAPFONTCRAFT_DIR/build.mjs" "target/craft-apps/bitmapfontcraft-web-$BITMAPFONTCRAFT_VERSION"
+TRANSLATIONCRAFT_DIR="${TRANSLATIONCRAFT_PATH:-$PWD/../../TranslationCraft}"
+TRANSLATIONCRAFT_VERSION="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' "$TRANSLATIONCRAFT_DIR/Info.plist")"
+node "$TRANSLATIONCRAFT_DIR/build.mjs" "target/craft-apps/translationcraft-web-$TRANSLATIONCRAFT_VERSION"
 cargo build --locked --release
 
 VERSION="$(/usr/libexec/PlistBuddy -c 'Print CFBundleShortVersionString' Info.plist)"

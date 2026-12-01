@@ -40,5 +40,11 @@
     "title": "BitmapFontCraft",
     "version": "0.2.0",
     "source": "local"
+  },
+  {
+    "id": "translationcraft",
+    "title": "TranslationCraft",
+    "version": "0.1.0",
+    "source": "local"
   }
 ]

@@ -69,6 +69,12 @@ pub fn craft_profile(id: &str) -> Option<Profile> {
             Icon::Pen,
             MINT,
         ),
+        "translationcraft" => (
+            "Belge ve ofis",
+            "i18next dil dosyalarını yan yana düzenle; eksik ve bozuk çevirileri bul.",
+            Icon::Note,
+            BLUE,
+        ),
         "spine-studio" => (
             "Video ve animasyon",
             "Spine 4.2 iskeletlerini, skin’leri, mesh’leri ve animasyonları düzenle.",

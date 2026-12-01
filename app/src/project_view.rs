@@ -171,6 +171,7 @@ fn suggested<'a>(path: &Path, openers: &'a [Opener]) -> Option<&'a Opener> {
         "ecproj" | "ecprojx" => "effectcraft",
         "spinepack" => "spine-studio",
         "ttf" | "otf" | "woff" | "woff2" | "ttc" | "otc" | "bfcraft" => "bitmapfontcraft",
+        "json" => "translationcraft",
         "png" | "jpeg" | "jpg" | "webp" | "heic" | "tiff" => "photocraft",
         "pdf" => "pdfcraft",
         "cany" => "craft-anything",
@@ -710,6 +711,15 @@ fn commits(
 mod tests {
     use super::*;
     use std::os::unix::fs::symlink;
+
+    #[test]
+    fn suggests_translationcraft_for_json_and_craft_anything_without_it() {
+        let opener = |editor: &str, title: &str| Opener { id: editor.into(), title: title.into(), editor: editor.into() };
+        let both = [opener("craft-anything", "Craft Anything"), opener("translationcraft", "TranslationCraft")];
+        assert_eq!(suggested(Path::new("locales/tr/common.json"), &both).map(|app| app.editor.as_str()), Some("translationcraft"));
+        assert_eq!(suggested(Path::new("notes.cany"), &both).map(|app| app.editor.as_str()), Some("craft-anything"));
+        assert_eq!(suggested(Path::new("tr.json"), &both[..1]).map(|app| app.editor.as_str()), Some("craft-anything"));
+    }
 
     #[test]
     fn browses_project_contents_and_keeps_symlinks_inside_root() {

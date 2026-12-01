@@ -26,6 +26,7 @@ pub struct LocalEditor {
 pub const LOCAL_EDITORS: &[LocalEditor] = &[
     LocalEditor { id: "spine-studio", title: "Spine Studio", port: 48376, system_fonts: false },
     LocalEditor { id: "bitmapfontcraft", title: "BitmapFontCraft", port: 48377, system_fonts: true },
+    LocalEditor { id: "translationcraft", title: "TranslationCraft", port: 48378, system_fonts: false },
 ];
 
 /// Whether the Craft app with this id may read the installed fonts.
