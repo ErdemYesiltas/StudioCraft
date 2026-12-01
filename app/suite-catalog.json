@@ -1,0 +1,21 @@
+[
+  {"id": "photocraft", "title": "PhotoCraft", "repo": "storytold/photocraft", "bundle": "ai.storyteller.photocraft", "team": "DJ6XS33FX8"},
+  {"id": "vectorcraft", "title": "VectorCraft", "repo": "storytold/vectorcraft", "bundle": "ai.storyteller.vectorcraft", "team": "DJ6XS33FX8"},
+  {"id": "filmcraft", "title": "FilmCraft", "repo": "storytold/filmcraft", "bundle": "ai.storyteller.filmcraft", "team": "DJ6XS33FX8"},
+  {"id": "lightcraft", "title": "LightCraft", "repo": "storytold/lightcraft", "bundle": "ai.storyteller.lightcraft", "team": "DJ6XS33FX8"},
+  {"id": "pdfcraft", "title": "PdfCraft", "repo": "storytold/pdfcraft", "bundle": "ai.storyteller.pdfcraft", "team": "DJ6XS33FX8"},
+  {"id": "effectcraft", "title": "EffectCraft", "repo": "storytold/effectcraft", "bundle": "ai.storyteller.effectcraft", "team": "DJ6XS33FX8"},
+  {"id": "anicraft", "title": "AniCraft", "repo": "storytold/anicraft", "bundle": "ai.storyteller.anicraft", "team": "DJ6XS33FX8"},
+  {"id": "designcraft", "title": "DesignCraft", "repo": "storytold/designcraft", "bundle": "ai.storyteller.designcraft", "team": "DJ6XS33FX8"},
+  {"id": "figcraft", "title": "FigCraft", "repo": "storytold/figcraft", "bundle": "ai.storyteller.figcraft", "team": "DJ6XS33FX8"},
+  {"id": "wordcraft", "title": "WordCraft", "repo": "storytold/wordcraft", "bundle": "ai.storyteller.wordcraft", "team": "DJ6XS33FX8"},
+  {"id": "soundcraft", "title": "SoundCraft", "repo": "storytold/soundcraft", "bundle": "ai.storyteller.soundcraft", "team": "DJ6XS33FX8"},
+  {"id": "deckcraft", "title": "DeckCraft", "repo": "storytold/deckcraft", "bundle": "ai.storyteller.deckcraft", "team": "DJ6XS33FX8"},
+  {"id": "cadcraft", "title": "CADCraft", "repo": "storytold/cadcraft", "bundle": "ai.storyteller.cadcraft", "team": "DJ6XS33FX8"},
+  {"id": "gridcraft", "title": "GridCraft", "repo": "storytold/gridcraft", "bundle": "ai.storyteller.gridcraft", "team": "DJ6XS33FX8"},
+  {"id": "texturecraft", "title": "TextureCraft", "repo": "storytold/texturecraft", "bundle": "ai.storyteller.texturecraft", "team": "DJ6XS33FX8"},
+  {"id": "materialcraft", "title": "MaterialCraft", "repo": "storytold/materialcraft", "bundle": "ai.storyteller.materialcraft", "team": "DJ6XS33FX8"},
+  {"id": "craft-anything", "title": "Craft Anything", "repo": "storytold/craft-anything", "bundle": "ai.storyteller.craft-anything", "team": "DJ6XS33FX8"},
+  {"id": "solidcraft", "title": "SolidCraft", "repo": "tangency-labs/solidcraft", "bundle": "io.tangencylabs.solidcraft", "team": "G5QA5U5X2S", "former_bundles": ["ai.storyteller.solidcraft", "ai.storyteller.solvecraft"]},
+  {"id": "mailcraft", "title": "MailCraft", "repo": "UCSLabs/mailcraft", "bundle": "io.github.billsecond.mailcraft", "team": null}
+]

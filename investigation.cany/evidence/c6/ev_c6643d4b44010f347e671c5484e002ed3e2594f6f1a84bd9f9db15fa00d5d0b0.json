@@ -1,0 +1,125 @@
+{
+  "id": "ev_c6643d4b44010f347e671c5484e002ed3e2594f6f1a84bd9f9db15fa00d5d0b0",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "fc6e753ea6f0993309147fce73545f3b7092ffee7000abfdda0467b842e727a0",
+    "name": "ArtCraft Launcher"
+  },
+  "operation": "native_functions_list",
+  "params": {
+    "limit": 8,
+    "offset": 0
+  },
+  "result": {
+    "functions": [
+      {
+        "address": "0x100000000",
+        "blocks": 0,
+        "found_by": "symbol",
+        "instructions": 0,
+        "name": "__mh_execute_header",
+        "name_source": "symbol",
+        "size": 0,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100001340",
+        "blocks": 5,
+        "found_by": "symbol",
+        "instructions": 26,
+        "name": "__RNvCs6dWlJzLIJ2Z_7___rustc12___rust_alloc",
+        "name_source": "symbol",
+        "size": 104,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1000013a8",
+        "blocks": 8,
+        "found_by": "symbol",
+        "instructions": 43,
+        "name": "__RNvCs6dWlJzLIJ2Z_7___rustc14___rust_realloc",
+        "name_source": "symbol",
+        "size": 172,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100001454",
+        "blocks": 8,
+        "found_by": "symbol",
+        "instructions": 35,
+        "name": "__RNvCs6dWlJzLIJ2Z_7___rustc19___rust_alloc_zeroed",
+        "name_source": "symbol",
+        "size": 140,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1000014e0",
+        "blocks": 8,
+        "found_by": "symbol",
+        "instructions": 28,
+        "name": "__RINvNtCsaHfKWZq67oM_4core3ptr9drop_glueINtNtCsknDr5v74dwp_5alloc3vec3VecNtCs7gfdo7VGRPR_9accesskit12CustomActionEEB1a_",
+        "name_source": "symbol",
+        "size": 112,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100001550",
+        "blocks": 6,
+        "found_by": "symbol",
+        "instructions": 24,
+        "name": "__RINvNtCsaHfKWZq67oM_4core3ptr9drop_glueINtNtCsknDr5v74dwp_5alloc3vec3VecNtCs7gfdo7VGRPR_9accesskit13PropertyValueEEB1a_",
+        "name_source": "symbol",
+        "size": 96,
+        "thunk_of": null
+      },
+      {
+        "address": "0x1000015b0",
+        "blocks": 21,
+        "found_by": "symbol",
+        "instructions": 54,
+        "name": "__RINvNtCsaHfKWZq67oM_4core3ptr9drop_glueNtCs7gfdo7VGRPR_9accesskit13PropertyValueEBD_",
+        "name_source": "symbol",
+        "size": 216,
+        "thunk_of": null
+      },
+      {
+        "address": "0x100001688",
+        "blocks": 1,
+        "found_by": "symbol",
+        "instructions": 24,
+        "name": "__RNvMNtCs7gfdo7VGRPR_9accesskit8geometryNtB2_6Affine19transform_rect_bbox",
+        "name_source": "symbol",
+        "size": 96,
+        "thunk_of": null
+      }
+    ],
+    "total": 41138
+  },
+  "summary": "41138 functions (showing 8).",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "indirect_jumps_unresolved",
+      "message": "5920 indirect jumps could not be resolved; code they reach may be missing"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 8,
+    "total": 41138,
+    "next_offset": 8
+  },
+  "locations": [],
+  "links": []
+}

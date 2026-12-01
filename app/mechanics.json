@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "values": [
+    {"name":"native app launch","group":"launcher","value":"system opener, separate process","source":"function 0x100218c60"},
+    {"name":"install and launch are separate actions","group":"launcher","value":true,"source":"function 0x1002de000"},
+    {"name":"release distribution","group":"catalog","value":"signed catalog, install and update delegated to the original launcher","source":"functions 0x100175af0 and 0x10020d540"},
+    {"name":"per-studio persistence","group":"studio","value":true,"source":"user request for a personalized studio"},
+    {"name":"web and bundled editors open in tabs on macOS","group":"studio","value":true,"source":"user request for tools inside the StudioCraft frame"},
+    {"name":"screenshot request","group":"verification","value":120,"unit":"frames","source":"user screenshot requirement"}
+  ]
+}

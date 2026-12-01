@@ -1,0 +1,108 @@
+{
+  "version": 5,
+  "name": "StudioCraft Launcher",
+  "request": "bu craft ile biten uygulamaları harmanlayan bir ortak editor istiyorum. aktif ettiğim craft app ini bu editor direkt kendi penceresinde açıcak ve full fonksiyon kullanabilecek. bu editor un adı StudioCraft olabilir. isteyen istediği şekilde bir studio ortamı kurabilir. örneğin bir yazılım studio sunda olması gereken craft uygulamaları indirilir ve bu editorle senkron çalışmaya başlar. animasyon studio su için farklı craft uygulamaları aktif edilir. kullanan kendine özel studio ortamı kurabilir. örneğin sesle ilgili işler için bir craft uygulaması açılır ve orada çalışır ya da çizimle işi varsa onun craft uygulamasını aktif eder ve direkt bu editor de bir sekme olarak açılır ve çalışmaya başlar.",
+  "target": {
+    "kind": "local",
+    "path": "/Applications/ArtCraft Launcher.app"
+  },
+  "stack": "Rust + egui (eframe)",
+  "status": "ready",
+  "note": "Ready: you called it done. Everything so far is kept; a new message carries on from here.",
+  "created_ms": 1795962517471,
+  "updated_ms": 1795963966091,
+  "checks": [
+    {
+      "round": 1,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963195674
+    },
+    {
+      "round": 2,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963284680
+    },
+    {
+      "round": 3,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963330477
+    },
+    {
+      "round": 4,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963547846
+    },
+    {
+      "round": 5,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963610247
+    },
+    {
+      "round": 6,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963655649
+    },
+    {
+      "round": 7,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963825292
+    },
+    {
+      "round": 8,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963878551
+    },
+    {
+      "round": 9,
+      "check": "build",
+      "passed": false,
+      "similarity": null,
+      "note": "Couldn't run the build: cargo isn't installed or isn't on your PATH.",
+      "artifacts": [],
+      "at_ms": 1795963917057
+    }
+  ],
+  "agent_session": "01a227c9-fce5-7c21-8ecb-9ab862dbe080",
+  "agent_session_by": "codex",
+  "agent_session_deep": true,
+  "capture_deep": true,
+  "allowed_actions": [],
+  "last_reply": "I’ll check how the app build finds Cargo, then run the build and verify it with `rebuild_check`.\nI made no app changes because the build and `rebuild_check` both stopped at missing Cargo, and this session’s approval settings blocked its installation. The visual comparison with ArtCraft Launcher and which Craft apps work fully inside StudioCraft tabs remain unverified.",
+  "asset_budget_usd": 5.0,
+  "generate_assets": false,
+  "builder": "Codex",
+  "not_working_checks": 3,
+  "decompiled": true
+}

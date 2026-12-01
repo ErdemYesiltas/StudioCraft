@@ -1,0 +1,2012 @@
+{
+  "id": "ev_2b1dbe324d8910e3f6cfe4237a2c803bb248e5a9d01a80bd8eb621c0324fc25a",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "fc6e753ea6f0993309147fce73545f3b7092ffee7000abfdda0467b842e727a0",
+    "name": "ArtCraft Launcher"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 100,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "Download|Open App|Launch|catalog|artcraft.ai"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x101a28b20",
+        "references": [
+          {
+            "from": "0x100084aec",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol12VersionTrackECs5U7sKiSBCEM_17artcraft_launcher"
+          },
+          {
+            "from": "0x1000854f4",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol12VersionTrackECs5U7sKiSBCEM_17artcraft_launcher"
+          },
+          {
+            "from": "0x100085764",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol12VersionTrackECs5U7sKiSBCEM_17artcraft_launcher"
+          }
+        ],
+        "section": "__const",
+        "text": "launcher_version"
+      },
+      {
+        "address": "0x101a28e28",
+        "references": [
+          {
+            "from": "0x10009fa74",
+            "function": "__RNvMs2_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_8Launcher5start"
+          },
+          {
+            "from": "0x1000a1b34",
+            "function": "sub_1000a0d4c"
+          }
+        ],
+        "section": "__const",
+        "text": "Show ArtCraft Launcher"
+      },
+      {
+        "address": "0x101a28e8f",
+        "references": [
+          {
+            "from": "0x10009fcc0",
+            "function": "__RNvMs2_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_8Launcher5start"
+          }
+        ],
+        "section": "__const",
+        "text": "Quit ArtCraft Launcher"
+      },
+      {
+        "address": "0x101a28ed8",
+        "references": [
+          {
+            "from": "0x100061298",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvXs1_Cs5U7sKiSBCEM_17artcraft_launcherNtB1f_11DesktopHostNtNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3app4Host6notify0uEB1f_"
+          },
+          {
+            "from": "0x10006129c",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvXs1_Cs5U7sKiSBCEM_17artcraft_launcherNtB1f_11DesktopHostNtNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3app4Host6notify0uEB1f_"
+          },
+          {
+            "from": "0x100096164",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100096168",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x1000965fc",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x10009f518",
+            "function": "__RNvMs2_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_8Launcher4tick"
+          },
+          {
+            "from": "0x10009f51c",
+            "function": "__RNvMs2_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_8Launcher4tick"
+          },
+          {
+            "from": "0x1000a1754",
+            "function": "sub_1000a0d4c"
+          },
+          {
+            "from": "0x1000a1758",
+            "function": "sub_1000a0d4c"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft Launcher"
+      },
+      {
+        "address": "0x101a28fc4",
+        "references": [
+          {
+            "from": "0x100094918",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100094d60",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::backend"
+      },
+      {
+        "address": "0x101a29235",
+        "references": [
+          {
+            "from": "0x10008b470",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldhECs5U7sKiSBCEM_17artcraft_launcher"
+          },
+          {
+            "from": "0x10008bd88",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldhECs5U7sKiSBCEM_17artcraft_launcher"
+          },
+          {
+            "from": "0x10008c08c",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldhECs5U7sKiSBCEM_17artcraft_launcher"
+          }
+        ],
+        "section": "__const",
+        "text": "simultaneous_downloads"
+      },
+      {
+        "address": "0x101a292c7",
+        "references": [
+          {
+            "from": "0x100068950",
+            "function": "__RINvXNvNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui8settingss6_1__NtB5_8SettingsNtNtCs9rXriefGmxT_10serde_core3ser9Serialize9serializeQINtNtCs90ami4KEEhM_3ron3ser10SerializerQNtNtCsknDr5v74dwp_5alloc6string6StringEECs5U7sKiSBCEM_17artcraft_launcher"
+          }
+        ],
+        "section": "__const",
+        "text": "launch_flags"
+      },
+      {
+        "address": "0x101a292f0",
+        "references": [
+          {
+            "from": "0x100089340",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldNtNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui8settings12FontSettingsECs5U7sKiSBCEM_17artcraft_launcher"
+          }
+        ],
+        "section": "__const",
+        "text": "hide_download_note"
+      },
+      {
+        "address": "0x101a29340",
+        "references": [
+          {
+            "from": "0x1000949d8",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft-launcher"
+      },
+      {
+        "address": "0x101a29381",
+        "references": [
+          {
+            "from": "0x10008fc64",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once15call_once_forceNCINvMNtBa_9once_lockINtB1b_8OnceLockINtNtCsaHfKWZq67oM_4core6result6ResultuNtNtCsknDr5v74dwp_5alloc6string6StringEE10initializeNCINvB1a_11get_or_initNCNvCs5U7sKiSBCEM_17artcraft_launcher27claim_notification_identity0E0zE0E0B3z_"
+          },
+          {
+            "from": "0x1000930fc",
+            "function": "__RNSNvYNCNvCs5U7sKiSBCEM_17artcraft_launcher4mains6_0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTRNtNtCs46KoemiDU6q_6eframe3epi15CreationContextEE9call_once6vtableB8_"
+          },
+          {
+            "from": "0x1000961e0",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x1000a5988",
+            "function": "__RNvNtCs5U7sKiSBCEM_17artcraft_launcher13settings_file4path"
+          }
+        ],
+        "section": "__const",
+        "text": "ai.storyteller.artcraft-launcher"
+      },
+      {
+        "address": "0x101a293a1",
+        "references": [
+          {
+            "from": "0x100061148",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMs0_Cs5U7sKiSBCEM_17artcraft_launcherNtB1f_5Waker14quit_from_tray0uEB1f_"
+          },
+          {
+            "from": "0x1000612fc",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvXs1_Cs5U7sKiSBCEM_17artcraft_launcherNtB1f_11DesktopHostNtNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3app4Host6notify0uEB1f_"
+          },
+          {
+            "from": "0x10008fd68",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once15call_once_forceNCINvMNtBa_9once_lockINtB1b_8OnceLockINtNtCsaHfKWZq67oM_4core6result6ResultuNtNtCsknDr5v74dwp_5alloc6string6StringEE10initializeNCINvB1a_11get_or_initNCNvCs5U7sKiSBCEM_17artcraft_launcher27claim_notification_identity0E0zE0E0B3z_"
+          },
+          {
+            "from": "0x10009426c",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x1000944cc",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100094658",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100096670",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100098670",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100098ae4",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x1000993b0",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x1000999a4",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x10009efcc",
+            "function": "__RNvMs2_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_8Launcher4tick"
+          },
+          {
+            "from": "0x1000a03fc",
+            "function": "sub_1000a0058"
+          },
+          {
+            "from": "0x1000a3420",
+            "function": "__RNvMs3_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_5Shell20sync_tray_visibility"
+          },
+          {
+            "from": "0x1000a609c",
+            "function": "__RNvXs0_NtNtNtCsaHfKWZq67oM_4core4iter8adapters10filter_mapINtB5_9FilterMapINtNtB7_4skip4SkipNtNtCslElat0oqjV8_3std3env6ArgsOsENCNvCs5U7sKiSBCEM_17artcraft_launcher4main0ENtNtNtB9_6traits8iterator8Iterator4nextB24_"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher"
+      },
+      {
+        "address": "0x101a2942f",
+        "references": [
+          {
+            "from": "0x1000925b4",
+            "function": "__RNCNvNtCs5U7sKiSBCEM_17artcraft_launcher7logging18install_panic_hook0B5_"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher::logging"
+      },
+      {
+        "address": "0x101a2a5fc",
+        "references": [
+          {
+            "from": "0x100093fa0",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100099d20",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          }
+        ],
+        "section": "__const",
+        "text": "ARTCRAFT_LAUNCHER_WAYLAND_RETR"
+      },
+      {
+        "address": "0x101a2a623",
+        "references": [
+          {
+            "from": "0x100094368",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft Launcher: another launcher already holds this account's instance port and was asked to show its window; exiting.\n"
+      },
+      {
+        "address": "0x101a2a69d",
+        "references": [
+          {
+            "from": "0x100093d50",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft-launcher 0.20.5\n"
+      },
+      {
+        "address": "0x101a2a6b6",
+        "references": [
+          {
+            "from": "0x10009c08c",
+            "function": "__RNvMNtCs5U7sKiSBCEM_17artcraft_launcher13settings_fileNtB2_7RonFile4read"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher::settings_file"
+      },
+      {
+        "address": "0x101a2a6d7",
+        "references": [
+          {
+            "from": "0x10009f49c",
+            "function": "__RNvMs2_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_8Launcher4tick"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft Launcher · {n} update available"
+      },
+      {
+        "address": "0x101a2a700",
+        "references": [
+          {
+            "from": "0x10009f4a4",
+            "function": "__RNvMs2_Cs5U7sKiSBCEM_17artcraft_launcherNtB5_8Launcher4tick"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft Launcher · {n} updates available"
+      },
+      {
+        "address": "0x101a2ae44",
+        "references": [
+          {
+            "from": "0x100093724",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          }
+        ],
+        "section": "__const",
+        "text": "warn,artcraft_launcher=info"
+      },
+      {
+        "address": "0x101a2ae5f",
+        "references": [
+          {
+            "from": "0x100098d7c",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          },
+          {
+            "from": "0x100098eec",
+            "function": "__RNvCs5U7sKiSBCEM_17artcraft_launcher4main"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft-launcher.log"
+      },
+      {
+        "address": "0x101a2b038",
+        "references": [
+          {
+            "from": "0x1000828b8",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldINtNtNtNtBO_11collections5btree3map8BTreeMapBK_mEECs5U7sKiSBCEM_17artcraft_launcher"
+          },
+          {
+            "from": "0x100083224",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldINtNtNtNtBO_11collections5btree3map8BTreeMapBK_mEECs5U7sKiSBCEM_17artcraft_launcher"
+          },
+          {
+            "from": "0x100083804",
+            "function": "__RINvXsa_NtCs90ami4KEEhM_3ron3serINtB6_8CompoundQNtNtCsknDr5v74dwp_5alloc6string6StringENtNtCs9rXriefGmxT_10serde_core3ser15SerializeStruct15serialize_fieldINtNtNtNtBO_11collections5btree3map8BTreeMapBK_mEECs5U7sKiSBCEM_17artcraft_launcher"
+          }
+        ],
+        "section": "__const",
+        "text": "launches"
+      },
+      {
+        "address": "0x101a2b4da",
+        "references": [
+          {
+            "from": "0x1000d330c",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDataINtNtCsknDr5v74dwp_5alloc3vec3VecNtNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed12CatalogAssetEENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerEB1U_"
+          },
+          {
+            "from": "0x100103cd4",
+            "function": "__RNvXs0_NtNtNtCsaHfKWZq67oM_4core4iter8adapters10filter_mapINtB5_9FilterMapINtNtNtCsknDr5v74dwp_5alloc3vec9into_iter8IntoIterNtNtCsiBHGq0sjPfL_10serde_json5value5ValueENCINvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed11lenient_vecB1Y_NtB2K_8RawAssetE0ENtNtNtB9_6traits8iterator8Iterator4nextB2M_"
+          }
+        ],
+        "section": "__const",
+        "text": "download_url"
+      },
+      {
+        "address": "0x101a2b61d",
+        "references": [
+          {
+            "from": "0x1000c3cb4",
+            "function": "__RINvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed1__NtB5_15CatalogDocumentNtNtCs9rXriefGmxT_10serde_core2de11Deserialize11deserializeNtNtNtCsJs1lNYvimd_4toml2de12deserializer12DeserializerEB7_"
+          },
+          {
+            "from": "0x1000c43e0",
+            "function": "__RINvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed1__NtB5_15CatalogDocumentNtNtCs9rXriefGmxT_10serde_core2de11Deserialize11deserializeNtNtNtCsJs1lNYvimd_4toml2de12deserializer12DeserializerEB7_"
+          },
+          {
+            "from": "0x1000c4cc0",
+            "function": "__RINvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed1__NtB5_15CatalogDocumentNtNtCs9rXriefGmxT_10serde_core2de11Deserialize11deserializeNtNtNtCsJs1lNYvimd_4toml2de12deserializer12DeserializerEB7_"
+          },
+          {
+            "from": "0x1000c70d8",
+            "function": "__RINvXNvXsf_NtCsJs1lNYvimd_4toml5valueNtB9_5ValueNtNtCs9rXriefGmxT_10serde_core2de11Deserialize11deserializeNtB3_12ValueVisitorNtBM_7Visitor9visit_mapNtNtNtNtBb_2de12deserializer5table14TableMapAccessECs1CtvoeYHxlk_22artcraft_launcher_core"
+          },
+          {
+            "from": "0x1000c7b40",
+            "function": "__RINvXs0_NtNtNtCsJs1lNYvimd_4toml2de12deserializer5valueNtB6_17ValueDeserializerNtNtCs9rXriefGmxT_10serde_core2de12Deserializer15deserialize_anyNtNtB1h_11ignored_any10IgnoredAnyECs1CtvoeYHxlk_22artcraft_launcher_core"
+          },
+          {
+            "from": "0x1000c81a4",
+            "function": "__RINvXs0_NtNtNtCsJs1lNYvimd_4toml2de12deserializer5valueNtB6_17ValueDeserializerNtNtCs9rXriefGmxT_10serde_core2de12Deserializer15deserialize_anyNtNvXsf_NtBc_5valueNtB2p_5ValueNtB1h_11Deserialize11deserialize12ValueVisitorECs1CtvoeYHxlk_22artcraft_launcher_core"
+          },
+          {
+            "from": "0x1000cbf9c",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDataINtNtBG_6option6OptionNtNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed14CatalogReleaseEENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerEB1J_"
+          },
+          {
+            "from": "0x1000cdbe8",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDataINtNtBG_6option6OptionNtNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed15CatalogReleasesEENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerEB1J_"
+          },
+          {
+            "from": "0x1000cebc8",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDataINtNtBG_6option6OptionNtNtCsknDr5v74dwp_5alloc6string6StringEENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerECs1CtvoeYHxlk_22artcraft_launcher_core"
+          },
+          {
+            "from": "0x1000d33e0",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDataINtNtCsknDr5v74dwp_5alloc3vec3VecNtNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed12CatalogAssetEENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerEB1U_"
+          },
+          {
+            "from": "0x1000d36a0",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDataINtNtCsknDr5v74dwp_5alloc3vec3VecNtNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed12CatalogAssetEENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerEB1U_"
+          },
+          {
+            "from": "0x1000d6fc0",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDatabENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerECs1CtvoeYHxlk_22artcraft_launcher_core"
+          },
+          {
+            "from": "0x1000d7690",
+            "function": "__RINvXs3_NtCs9rXriefGmxT_10serde_core2deINtNtCsaHfKWZq67oM_4core6marker11PhantomDatayENtB6_15DeserializeSeed11deserializeNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5value17ValueDeserializerECs1CtvoeYHxlk_22artcraft_launcher_core"
+          },
+          {
+            "from": "0x1000e14c4",
+            "function": "__RINvYNtNtNtNtCsJs1lNYvimd_4toml2de12deserializer5table14TableMapAccessNtNtCs9rXriefGmxT_10serde_core2de9MapAccess10next_valueINtNtCsknDr5v74dwp_5alloc3vec3VecNtNtBb_5value5ValueEECs1CtvoeYHxlk_22artcraft_launcher_core"
+          }
+        ],
+        "section": "__const",
+        "text": "floating-point number overflowedstruct Page with 5 elementsstruct PageFeature with 2 elementsstruct PageShot with 3 elementsstruct Record with 22 elementsstruct Descriptor with 8 elementsstruct Target with 3 elementsstruct Download with 4 elementsstruct Isolation with 4 elementsstruct Artifact with 4 elementsstruct Row with 6 elementsfewer elements in map"
+      },
+      {
+        "address": "0x101a2b7f8",
+        "references": [
+          {
+            "from": "0x1000b0b24",
+            "function": "__RINvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed11lenient_mapNtNtCsiBHGq0sjPfL_10serde_json5value5ValueNtB2_6RawAppEB4_"
+          },
+          {
+            "from": "0x1000b0b3c",
+            "function": "__RINvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed11lenient_mapNtNtCsiBHGq0sjPfL_10serde_json5value5ValueNtB2_6RawAppEB4_"
+          },
+          {
+            "from": "0x1000beba4",
+            "function": "__RINvNtNtNtNtCsaHfKWZq67oM_4core5slice4sort6stable9quicksort9quicksortRNtNtCs1CtvoeYHxlk_22artcraft_launcher_core7release7ReleaseNCINvMNtCsknDr5v74dwp_5alloc5sliceSB15_11sort_by_keyINtNtBa_6option6OptionxENCINvB18_25ranked_nightly_candidatesINtNtNtNtBa_4iter8adapters6filter6FilterINtNtB8_4iter4IterB16_ENCNvB18_26choose_version_with_policys0_0EEs2_0E0EB1a_"
+          },
+          {
+            "from": "0x1000bfa54",
+            "function": "__RINvNtNtNtNtCsaHfKWZq67oM_4core5slice4sort6stable9quicksort9quicksortTNtCs3L0j2Cl009W_6semver7VersionRNtNtCs1CtvoeYHxlk_22artcraft_launcher_core7release7ReleaseENCINvMNtCsknDr5v74dwp_5alloc5sliceSB15_7sort_byNCINvB1E_25ranked_nightly_candidatesINtNtNtNtBa_4iter8adapters6filter6FilterINtNtB8_4iter4IterB1C_ENCNvB1E_26choose_version_with_policys0_0EEs_0E0EB1G_"
+          },
+          {
+            "from": "0x1000c073c",
+            "function": "__RINvNtNtNtNtCsaHfKWZq67oM_4core5slice4sort6stable9quicksort9quicksortTNtNtCsknDr5v74dwp_5alloc6string6StringNtNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed6RawAppENCINvMNtB1a_5sliceSB15_7sort_byNCINvXs1o_NtNtNtB1a_11collections5btree3mapINtB3g_8BTreeMapB16_B1I_EINtNtNtNtBa_4iter6traits7collect12FromIteratorB15_E9from_iterINtNtNtB4j_8adapters10filter_map9FilterMapNtNtCsiBHGq0sjPfL_10serde_json3map8IntoIterNCINvB1K_11lenient_mapNtNtB5V_5value5ValueB1I_E0EE0E0EB1M_"
+          },
+          {
+            "from": "0x1000c1034",
+            "function": "__RINvNtNtNtNtCsaHfKWZq67oM_4core5slice4sort6stable9quicksort9quicksortTNtNtCsknDr5v74dwp_5alloc6string6StringNtNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed7FeedAppENCINvMNtB1a_5sliceSB15_7sort_byNCINvXs1o_NtNtNtB1a_11collections5btree3mapINtB3h_8BTreeMapB16_B1I_EINtNtNtNtBa_4iter6traits7collect12FromIteratorB15_E9from_iterINtNtNtB4k_8adapters3map3MapINtB3h_8IntoIterB16_NtB1K_6RawAppENCNvMB1K_NtB1K_4Feed5parse0EE0E0EB1M_"
+          },
+          {
+            "from": "0x1000e3738",
+            "function": "__RNCNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB4_15VerifiedCatalog8activate0B6_"
+          },
+          {
+            "from": "0x1000e4e38",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB2_15VerifiedCatalog6verify"
+          },
+          {
+            "from": "0x1000e4e3c",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB2_15VerifiedCatalog6verify"
+          },
+          {
+            "from": "0x1000e5388",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB2_15VerifiedCatalog6verify"
+          },
+          {
+            "from": "0x1000e5394",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB2_15VerifiedCatalog6verify"
+          },
+          {
+            "from": "0x1000e646c",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB2_15VerifiedCatalog6verify"
+          },
+          {
+            "from": "0x1000e6470",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB2_15VerifiedCatalog6verify"
+          },
+          {
+            "from": "0x1000e6478",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalogNtB2_15VerifiedCatalog6verify"
+          },
+          {
+            "from": "0x1000e74a0",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core4feedNtB2_4Feed18parse_catalog_toml"
+          },
+          {
+            "from": "0x1000e74a4",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core4feedNtB2_4Feed18parse_catalog_toml"
+          },
+          {
+            "from": "0x1000e8908",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core4feedNtB2_4Feed29parse_signed_catalog_with_key"
+          },
+          {
+            "from": "0x1000e890c",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core4feedNtB2_4Feed29parse_signed_catalog_with_key"
+          },
+          {
+            "from": "0x1000eb41c",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core4feedNtB2_4Feed5parse"
+          },
+          {
+            "from": "0x1000eb4a4",
+            "function": "__RNvMNtCs1CtvoeYHxlk_22artcraft_launcher_core4feedNtB2_4Feed5parse"
+          },
+          {
+            "from": "0x1000f5c54",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalog10pinned_key"
+          },
+          {
+            "from": "0x1000f5c58",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalog10pinned_key"
+          },
+          {
+            "from": "0x1000f5c60",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalog10pinned_key"
+          },
+          {
+            "from": "0x1000f72a8",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalog15check_signature"
+          },
+          {
+            "from": "0x1000f72b4",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core14hosted_catalog15check_signature"
+          },
+          {
+            "from": "0x1000f986c",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7nightly5parse"
+          },
+          {
+            "from": "0x1000fbe88",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7release17release_from_sums"
+          },
+          {
+            "from": "0x1000fbe8c",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7release17release_from_sums"
+          },
+          {
+            "from": "0x1000fbe94",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7release17release_from_sums"
+          },
+          {
+            "from": "0x1000fdb60",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7release21parse_github_versions"
+          },
+          {
+            "from": "0x1000fdf18",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7release21parse_github_versions"
+          },
+          {
+            "from": "0x1000fee54",
+            "function": "__RNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7release25parse_github_release_list"
+          }
+        ],
+        "section": "__const",
+        "text": "https://getartcraft.com/launcher-screenshotsv1https://raw.githubusercontent.com/storytold/craft-launcher-assetsbrowser_download_urldigestcatalog is not UTF-8artcraft-launcherphotocraftThe image editor you already know how to use.Layers, masks, adjustment layers, layer styles, type, vectors and brushes in a native app. Open source, offline, and yours.\n\nPhotoCraft keeps the menus, shortcuts and panels your hands already know, so there is nothing to relearn.Native GPU canvasNo Electron and no web view: a fast native compositor.Real layered filesOpens and saves layered PSD and PSB documents.Non-destructive editingAdjustment layers, live-preview filters, smart objects and layer styles.On-device selectionSubject and object selection and mask refinement run locally.Serious color8-, 16- and 32-bit RGB, CMYK, Lab and Grayscale, with ICC color management and soft proofing.demoCurves and type layersadjustmentsLevels with a live histogramlayer-stylesLayer styles on live typemasksSelections and masked adjustmentsmacOS, Windows, Linux, FreeBSD, webvectorcraftVector illustration, with familiar tools and editable effects.A native vector illustration app with the pen, panels and shortcuts illustrators expect. Open source, and it also runs in a browser.The workflow you knowPen, direct selection, shape booleans, snapping guides and an appearance panel, laid out the way you expect.Genuinely fastDrawings with thousands of shapes stay responsive on a retina display.Booleans that don't failShape booleans work on the exact curves, so there is no \"cannot perform operation\", and undo is unlimited.Live, editable effectsBlends, envelope distort, gradient mesh, repeats, glows and drop shadows all stay editable.Image tracingTurn raster images into clean vector paths, with presets for the common cases.Open formatsNative JSON documents, SVG and PDF import and export, and PNG, JPEG and WebP output.neonThe Neon Drive posterribbonsLive blendssheetA feature sheet and the Layers panelbezierPathfinder and exact booleansfilmcraftProfessional video editing, rebuilt from scratch.A native video editor with source and program monitors, a real timeline and every trim mode.A timeline you already knowSource and program monitors, three-point editing, every trim mode and J/K/L trimming.Frame-exact timeAn integer timebase keeps 23.976 and 29.97 drop-frame footage exact, with no drift.Its own codecsNo FFmpeg inside: native support for H.264, HEVC, ProRes, VP9, AAC and Opus.Color gradingCurves, color wheels, HSL secondaries, LUTs and HDR and log workflows, with scopes to check the result.Effects and keyframesVideo effects and transitions, keyframes with value and velocity graphs, and a linear-light GPU compositor.Broadcast-ready audioEBU R128 loudness meters, a mixer with automation and native audio effects.The Color workspace, with scopesassemblyThe Assembly workspacekeyframesKeyframes in Effect ControlslightcraftYour photos. Your pixels. Your machine.A fast photo library and non-destructive raw developer. No account, no cloud, no telemetry and no subscription.Non-destructive by designA wide-gamut, 32-bit float pipeline that never touches your originals.Every control you reach forLight, color, effects, tone curve, a color mixer, color grading wheels and built-in presets.Precise maskingBrush, gradient and range masks, plus sky, subject and background masks.Native raw decodingSupport for the main camera raw formats: DNG, CR2, ARW, NEF, RAF, RW2, PEF and ORF.A library that keeps upAlbums, ratings, flags and search, with grids that stay smooth on large catalogs.Instant feedbackThe GPU pipeline updates the preview as you move a slider, even on large raw files.heroThe Edit viewcurveThe tone curvegradingColor grading wheelsmaskingA radial mask over a sky maskpdfcraftThe open-source PDF workbench.Read, organize, combine, split and secure PDFs in a fast, native app. No account, no telemetry and no cloud.Faithful renderingWorld scripts, vertical Japanese, color emoji and transparency.Search as you typeInstant find, and text selection that follows the document's real reading order"
+      },
+      {
+        "address": "0x101a7150d",
+        "references": [
+          {
+            "from": "0x1001086ac",
+            "function": "__RNvXs_NtCs9rXriefGmxT_10serde_core2deNtNvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feeds0_1__NtBG_10CatalogAppNtB4_11Deserialize11deserialize9___VisitorNtB4_8Expected3fmtBI_"
+          }
+        ],
+        "section": "__const",
+        "text": "struct CatalogApp"
+      },
+      {
+        "address": "0x101a7151e",
+        "references": [
+          {
+            "from": "0x1001086c4",
+            "function": "__RNvXs_NtCs9rXriefGmxT_10serde_core2deNtNvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feeds1_1__NtBG_15CatalogReleasesNtB4_11Deserialize11deserialize9___VisitorNtB4_8Expected3fmtBI_"
+          }
+        ],
+        "section": "__const",
+        "text": "struct CatalogReleases"
+      },
+      {
+        "address": "0x101a71534",
+        "references": [
+          {
+            "from": "0x1001086dc",
+            "function": "__RNvXs_NtCs9rXriefGmxT_10serde_core2deNtNvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feeds2_1__NtBG_14CatalogReleaseNtB4_11Deserialize11deserialize9___VisitorNtB4_8Expected3fmtBI_"
+          }
+        ],
+        "section": "__const",
+        "text": "struct CatalogRelease"
+      },
+      {
+        "address": "0x101a71549",
+        "references": [
+          {
+            "from": "0x1001086f4",
+            "function": "__RNvXs_NtCs9rXriefGmxT_10serde_core2deNtNvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feeds3_1__NtBG_12CatalogAssetNtB4_11Deserialize11deserialize9___VisitorNtB4_8Expected3fmtBI_"
+          }
+        ],
+        "section": "__const",
+        "text": "struct CatalogAsset"
+      },
+      {
+        "address": "0x101a715c3",
+        "references": [
+          {
+            "from": "0x10010879c",
+            "function": "__RNvXs_NtCs9rXriefGmxT_10serde_core2deNtNvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feeds_1__NtBG_15CatalogLauncherNtB4_11Deserialize11deserialize9___VisitorNtB4_8Expected3fmtBI_"
+          }
+        ],
+        "section": "__const",
+        "text": "struct CatalogLauncher"
+      },
+      {
+        "address": "0x101a7160b",
+        "references": [
+          {
+            "from": "0x1001087fc",
+            "function": "__RNvXs_NtCs9rXriefGmxT_10serde_core2deNtNvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core7nightlys1_1__NtBG_8DownloadNtB4_11Deserialize11deserialize9___VisitorNtB4_8Expected3fmtBI_"
+          }
+        ],
+        "section": "__const",
+        "text": "struct Download"
+      },
+      {
+        "address": "0x101a716f0",
+        "references": [
+          {
+            "from": "0x1000c4f98",
+            "function": "__RINvXNvNtCs1CtvoeYHxlk_22artcraft_launcher_core4feed1__NtB5_15CatalogDocumentNtNtCs9rXriefGmxT_10serde_core2de11Deserialize11deserializeNtNtNtCsJs1lNYvimd_4toml2de12deserializer12DeserializerEB7_"
+          }
+        ],
+        "section": "__const",
+        "text": "launcher"
+      },
+      {
+        "address": "0x101a71e90",
+        "references": [
+          {
+            "from": "0x1001d7038",
+            "function": "__RNvMs_NtCs5TT4OuJAaZR_24artcraft_launcher_native15nightly_profileNtB4_7Adapter16launch_arguments"
+          },
+          {
+            "from": "0x1001d703c",
+            "function": "__RNvMs_NtCs5TT4OuJAaZR_24artcraft_launcher_native15nightly_profileNtB4_7Adapter16launch_arguments"
+          }
+        ],
+        "section": "__const",
+        "text": "--launch-profile"
+      },
+      {
+        "address": "0x101a727f9",
+        "references": [
+          {
+            "from": "0x100134ddc",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB1f_13NativeBackend22detect_nightly_records0uEB1h_"
+          },
+          {
+            "from": "0x10017d360",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend21prepare_job_expectings1_00Bb_"
+          },
+          {
+            "from": "0x1001838b8",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x10018471c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100184840",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100184d10",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100185ca8",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x100185e8c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x100185f70",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x100186094",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x1001861ac",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x10018681c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x1001869a4",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x100186ab8",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x100186e2c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x10018813c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x1001d48a8",
+            "function": "__RNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB5_13NativeBackend21prepare_job_expecting"
+          },
+          {
+            "from": "0x1002019e8",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend17remember_put_back"
+          },
+          {
+            "from": "0x100230f90",
+            "function": "__RNvXsc_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB5_13NativeBackendNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol7Backend15nightly_context"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::backend"
+      },
+      {
+        "address": "0x101a72871",
+        "references": [
+          {
+            "from": "0x100133cfc",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB1f_13NativeBackend15update_launchers_0uEB1h_"
+          },
+          {
+            "from": "0x100133d00",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB1f_13NativeBackend15update_launchers_0uEB1h_"
+          },
+          {
+            "from": "0x100178564",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend15update_launchers_00Bb_"
+          },
+          {
+            "from": "0x100178568",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend15update_launchers_00Bb_"
+          },
+          {
+            "from": "0x100178c0c",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend15update_launchers_0s_0Bb_"
+          },
+          {
+            "from": "0x100178c10",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend15update_launchers_0s_0Bb_"
+          },
+          {
+            "from": "0x100193ce0",
+            "function": "__RNSNvYNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtBe_13NativeBackend15update_launchers_00INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol8JobPhaseEE9call_once6vtableBg_"
+          },
+          {
+            "from": "0x100193ce8",
+            "function": "__RNSNvYNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtBe_13NativeBackend15update_launchers_00INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol8JobPhaseEE9call_once6vtableBg_"
+          },
+          {
+            "from": "0x1001cffa0",
+            "function": "__RNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB5_13NativeBackend16check_nightly_at"
+          },
+          {
+            "from": "0x1001e3d94",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native11self_update13installs_from"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft-launcher"
+      },
+      {
+        "address": "0x101a7315d",
+        "references": [
+          {
+            "from": "0x100190dbc",
+            "function": "__RNCNvXs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native6sourceNtB7_12GitHubSourceNtB7_13ReleaseSource6latest0B9_"
+          },
+          {
+            "from": "0x1001910c8",
+            "function": "__RNCNvXs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native6sourceNtB7_12GitHubSourceNtB7_13ReleaseSource6latest0B9_"
+          },
+          {
+            "from": "0x10021e704",
+            "function": "__RNvXs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native6sourceNtB5_12GitHubSourceNtB5_13ReleaseSource10newest_tag"
+          },
+          {
+            "from": "0x10021fb94",
+            "function": "__RNvXs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native6sourceNtB5_12GitHubSourceNtB5_13ReleaseSource4save"
+          },
+          {
+            "from": "0x10021fc70",
+            "function": "__RNvXs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native6sourceNtB5_12GitHubSourceNtB5_13ReleaseSource4save"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::source"
+      },
+      {
+        "address": "0x101a7319a",
+        "references": [
+          {
+            "from": "0x100185944",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          }
+        ],
+        "section": "__const",
+        "text": "her-catalog.toml"
+      },
+      {
+        "address": "0x101a731e8",
+        "references": [
+          {
+            "from": "0x100184728",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100185e74",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          }
+        ],
+        "section": "__const",
+        "text": "the signed release catalog asked us to slow down (HTTP 429); holding off"
+      },
+      {
+        "address": "0x101a73256",
+        "references": [
+          {
+            "from": "0x100131460",
+            "function": "__RINvNtNtCs5TT4OuJAaZR_24artcraft_launcher_native7install5macos14check_and_swapNvNtB6_7process15run_with_outputEB6_"
+          }
+        ],
+        "section": "__const",
+        "text": ".artcraft-launcher-backup-"
+      },
+      {
+        "address": "0x101a73273",
+        "references": [
+          {
+            "from": "0x1002120f4",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7notices4load"
+          },
+          {
+            "from": "0x100212548",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7notices4load"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::notices"
+      },
+      {
+        "address": "0x101a738fd",
+        "references": [
+          {
+            "from": "0x100130540",
+            "function": "__RINvNtCsiBHGq0sjPfL_10serde_json3ser6to_vecNtNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend15SignedFeedCacheEBJ_"
+          },
+          {
+            "from": "0x100176ad4",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100176c74",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100176ffc",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100207790",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend24load_signed_nightly_feed"
+          },
+          {
+            "from": "0x100207aac",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend24load_signed_nightly_feed"
+          },
+          {
+            "from": "0x10020ae50",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend9load_feed"
+          },
+          {
+            "from": "0x10020b0d4",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend9load_feed"
+          }
+        ],
+        "section": "__const",
+        "text": "catalog"
+      },
+      {
+        "address": "0x101a73eb8",
+        "references": [
+          {
+            "from": "0x100136410",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMsb_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB1f_13NativeBackend17fetch_screenshots0uEB1h_"
+          },
+          {
+            "from": "0x1001e3b10",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native11screenshots8download"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::screenshots"
+      },
+      {
+        "address": "0x101a73eff",
+        "references": [
+          {
+            "from": "0x100175d40",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100175d44",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100184594",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100184598",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100186448",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x10018644c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          }
+        ],
+        "section": "__const",
+        "text": "hosted catalog "
+      },
+      {
+        "address": "0x101a73f1e",
+        "references": [
+          {
+            "from": "0x100175cb0",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100175cb4",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100184a68",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100184a6c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100186600",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x100186604",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          }
+        ],
+        "section": "__const",
+        "text": "catalog is not UTF-8"
+      },
+      {
+        "address": "0x101a73f48",
+        "references": [
+          {
+            "from": "0x100175d8c",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x1001846c8",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          },
+          {
+            "from": "0x100186530",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          }
+        ],
+        "section": "__const",
+        "text": "catalog signature is not published"
+      },
+      {
+        "address": "0x101a73fd7",
+        "references": [
+          {
+            "from": "0x10017d058",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend21prepare_job_expectings1_00Bb_"
+          },
+          {
+            "from": "0x10017d11c",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend21prepare_job_expectings1_00Bb_"
+          }
+        ],
+        "section": "__const",
+        "text": "The download paused because the connection keeps dropping. Press Resume to continue where it "
+      },
+      {
+        "address": "0x101a7403c",
+        "references": [
+          {
+            "from": "0x10019ad28",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native5pathsNtB2_5Paths12new_resolved"
+          },
+          {
+            "from": "0x10019ad54",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native5pathsNtB2_5Paths12new_resolved"
+          },
+          {
+            "from": "0x10019b2a4",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native5pathsNtB2_5Paths3new"
+          },
+          {
+            "from": "0x10019b314",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native5pathsNtB2_5Paths3new"
+          },
+          {
+            "from": "0x1001ee754",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native15single_instance5claim"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft LauncherInstalls and updates the Craft App Suitestorytold/craft-launcher"
+      },
+      {
+        "address": "0x101a7409e",
+        "references": [
+          {
+            "from": "0x100175e08",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100176060",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100176400",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100176bb8",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::hosted_catalog"
+      },
+      {
+        "address": "0x101a740c6",
+        "references": [
+          {
+            "from": "0x100175bf4",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          }
+        ],
+        "section": "__const",
+        "text": "https://getartcraft.com/launcher-catalog.toml.sig"
+      },
+      {
+        "address": "0x101a743f9",
+        "references": [
+          {
+            "from": "0x1001d0bac",
+            "function": "__RNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB5_13NativeBackend16check_nightly_at"
+          }
+        ],
+        "section": "__const",
+        "text": "id file.this copy of ArtCraft Launcher can't update itself; download the new version instead"
+      },
+      {
+        "address": "0x101a74480",
+        "references": [
+          {
+            "from": "0x100182e2c",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend16check_nightly_ats4_0B9_"
+          }
+        ],
+        "section": "__const",
+        "text": "The signed Developer Builds catalog is unavailable or has no current candidate. Refresh before installing; retained copies can "
+      },
+      {
+        "address": "0x101a7466b",
+        "references": [
+          {
+            "from": "0x100175b74",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          }
+        ],
+        "section": "__const",
+        "text": "launcher-catalog.json"
+      },
+      {
+        "address": "0x101a7470d",
+        "references": [
+          {
+            "from": "0x10250a498",
+            "function": null
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft-launcher:challenge "
+      },
+      {
+        "address": "0x101a74908",
+        "references": [
+          {
+            "from": "0x100137c94",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process22open_url_with_fallback0uEB1d_"
+          },
+          {
+            "from": "0x100137dd4",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process22open_url_with_fallback0uEB1d_"
+          },
+          {
+            "from": "0x100138060",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process22open_url_with_fallback0uEB1d_"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::process"
+      },
+      {
+        "address": "0x101a74c6a",
+        "references": [
+          {
+            "from": "0x1001990c0",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native13feed_throttleNtB2_12FeedThrottle8finished"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::feed_throttle"
+      },
+      {
+        "address": "0x101a74cc8",
+        "references": [
+          {
+            "from": "0x10019a108",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native13github_budgetNtB2_12GitHubBudget4save"
+          },
+          {
+            "from": "0x10019a1e0",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native13github_budgetNtB2_12GitHubBudget4save"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::github_budget"
+      },
+      {
+        "address": "0x101a74e52",
+        "references": [
+          {
+            "from": "0x10019ae50",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native5pathsNtB2_5Paths12new_resolved"
+          },
+          {
+            "from": "0x10019ae54",
+            "function": "__RNvMNtCs5TT4OuJAaZR_24artcraft_launcher_native5pathsNtB2_5Paths12new_resolved"
+          },
+          {
+            "from": "0x1001f5774",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native5paths13portable_root"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraftLauncherData"
+      },
+      {
+        "address": "0x101a74ec8",
+        "references": [
+          {
+            "from": "0x1001334a8",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB1f_13NativeBackend10detect_all0uEB1h_"
+          },
+          {
+            "from": "0x100135498",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB1f_13NativeBackend22detect_nightly_records0uEB1h_"
+          },
+          {
+            "from": "0x100135610",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB1f_13NativeBackend22detect_nightly_records0uEB1h_"
+          },
+          {
+            "from": "0x10018e084",
+            "function": "__RNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install13download_turn0B5_"
+          },
+          {
+            "from": "0x1001ecb34",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native15nightly_profile14validate_paths"
+          },
+          {
+            "from": "0x1001ed144",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native15nightly_profile17validate_download"
+          },
+          {
+            "from": "0x1001ffa88",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend16planned_download"
+          },
+          {
+            "from": "0x1001ffe14",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend16planned_download"
+          },
+          {
+            "from": "0x10020dfe8",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          },
+          {
+            "from": "0x10020f9bc",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install8download"
+          }
+        ],
+        "section": "__const",
+        "text": "downloads"
+      },
+      {
+        "address": "0x101a7528d",
+        "references": [
+          {
+            "from": "0x10018bdbc",
+            "function": "__RNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend19run_nightly_installs_0B5_"
+          },
+          {
+            "from": "0x1001a4108",
+            "function": "__RNvMs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native4httpNtB5_4Http8download"
+          },
+          {
+            "from": "0x1001a559c",
+            "function": "__RNvMs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native4httpNtB5_4Http8download"
+          },
+          {
+            "from": "0x1001a5794",
+            "function": "__RNvMs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native4httpNtB5_4Http8download"
+          },
+          {
+            "from": "0x1001a59d0",
+            "function": "__RNvMs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native4httpNtB5_4Http8download"
+          },
+          {
+            "from": "0x1001f25f8",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native4http15clean_downloads"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::http"
+      },
+      {
+        "address": "0x101a752b1",
+        "references": [
+          {
+            "from": "0x10018be6c",
+            "function": "__RNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend19run_nightly_installs_0B5_"
+          }
+        ],
+        "section": "__const",
+        "text": "The launcher's GitHub budget i"
+      },
+      {
+        "address": "0x101a752df",
+        "references": [
+          {
+            "from": "0x100176314",
+            "function": "__RNCINvMs0_NtNtCslElat0oqjV8_3std4sync4onceNtB8_4Once9call_onceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native14hosted_catalog9load_once0E0B14_"
+          },
+          {
+            "from": "0x100185e04",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x1001863c8",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x10021e274",
+            "function": "__RNvXNtNtNtCsaHfKWZq67oM_4core3ops8function5implsRNCINvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend21nightly_catalog_fetchNCNCNvMs7_BQ_NtBQ_13NativeBackend16check_nightly_ats4_00NCINvBQ_15nightly_catalogB21_E0E0INtB4_2FnTRejEE4callBS_"
+          }
+        ],
+        "section": "__const",
+        "text": "catalog resources must use the p"
+      },
+      {
+        "address": "0x101a75312",
+        "references": [
+          {
+            "from": "0x10010c818",
+            "function": "__RINvMs0_NtCsfw5G1bfyaIW_4ureq6configINtB6_13ConfigBuilderNtNtB6_9typestate10AgentScopeE10user_agentReECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10010c81c",
+            "function": "__RINvMs0_NtCsfw5G1bfyaIW_4ureq6configINtB6_13ConfigBuilderNtNtB6_9typestate10AgentScopeE10user_agentReECs5TT4OuJAaZR_24artcraft_launcher_native"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraftLaunche"
+      },
+      {
+        "address": "0x101a75329",
+        "references": [
+          {
+            "from": "0x1001a2a3c",
+            "function": "__RNvMs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native4httpNtB5_4Http3new"
+          }
+        ],
+        "section": "__const",
+        "text": "ARTCRAFT_LAUNCHER_GITHUB_TOKEN"
+      },
+      {
+        "address": "0x101a753bf",
+        "references": [
+          {
+            "from": "0x1001a58a8",
+            "function": "__RNvMs0_NtCs5TT4OuJAaZR_24artcraft_launcher_native4httpNtB5_4Http8download"
+          }
+        ],
+        "section": "__const",
+        "text": "the download doesn't match its published checksum, so it "
+      },
+      {
+        "address": "0x101a7615d",
+        "references": [
+          {
+            "from": "0x1001d4a6c",
+            "function": "__RNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB5_13NativeBackend21prepare_job_expecting"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft Launcher is restarting to finish its update. Try again"
+      },
+      {
+        "address": "0x101a76298",
+        "references": [
+          {
+            "from": "0x10011457c",
+            "function": "__RINvNtCs5TT4OuJAaZR_24artcraft_launcher_native12nightly_unix20verify_mac_signatureNvNtB4_7process15run_with_outputEB4_"
+          },
+          {
+            "from": "0x100114588",
+            "function": "__RINvNtCs5TT4OuJAaZR_24artcraft_launcher_native12nightly_unix20verify_mac_signatureNvNtB4_7process15run_with_outputEB4_"
+          },
+          {
+            "from": "0x100116170",
+            "function": "__RINvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install24complete_nightly_installNCNvB2_23install_at_with_profiles2_0EB4_"
+          },
+          {
+            "from": "0x10011617c",
+            "function": "__RINvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install24complete_nightly_installNCNvB2_23install_at_with_profiles2_0EB4_"
+          },
+          {
+            "from": "0x100117430",
+            "function": "__RINvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install24complete_nightly_installNCNvB2_23install_at_with_profiles2_0EB4_"
+          },
+          {
+            "from": "0x10011743c",
+            "function": "__RINvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install24complete_nightly_installNCNvB2_23install_at_with_profiles2_0EB4_"
+          },
+          {
+            "from": "0x100136b18",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native15single_instance6listen0uEB1d_"
+          },
+          {
+            "from": "0x100136cd8",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native15single_instance6listen0uEB1d_"
+          },
+          {
+            "from": "0x1001388a4",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process32ensure_discord_detection_started0uEB1d_"
+          },
+          {
+            "from": "0x1001388a8",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process32ensure_discord_detection_started0uEB1d_"
+          },
+          {
+            "from": "0x1001388b0",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process32ensure_discord_detection_started0uEB1d_"
+          },
+          {
+            "from": "0x1001388e0",
+            "function": "__RINvNtNtCslElat0oqjV8_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process32ensure_discord_detection_started0uEB1d_"
+          },
+          {
+            "from": "0x10014e8f8",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringB28_NtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10014e950",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringB28_NtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10014e960",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringB28_NtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10014ee58",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol12VersionTrackNtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10014eeb0",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol12VersionTrackNtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10014eec0",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol12VersionTrackNtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10014f350",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native14nightly_lookup6RecordNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014f360",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native14nightly_lookup6RecordNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014f384",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native14nightly_lookup6RecordNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014f954",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native8manifest16InstalledReleaseNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014f964",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native8manifest16InstalledReleaseNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014f988",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native8manifest16InstalledReleaseNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014fe94",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native8manifest6RecordNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014fea4",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native8manifest6RecordNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x10014fec8",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCs5TT4OuJAaZR_24artcraft_launcher_native8manifest6RecordNtNtBe_5alloc6GlobalEB2x_"
+          },
+          {
+            "from": "0x1001504fc",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCsiBHGq0sjPfL_10serde_json5value5ValueNtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10015050c",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCsiBHGq0sjPfL_10serde_json5value5ValueNtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x100150530",
+            "function": "__RINvNvXs0_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB8_8BTreeMappppENtNtCsaHfKWZq67oM_4core5clone5Clone5clone13clone_subtreeNtNtBe_6string6StringNtNtCsiBHGq0sjPfL_10serde_json5value5ValueNtNtBe_5alloc6GlobalECs5TT4OuJAaZR_24artcraft_launcher_native"
+          },
+          {
+            "from": "0x10015e500",
+            "function": "__RINvXs1o_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB7_8BTreeMapNtNtBd_6string6StringNtNtCs1CtvoeYHxlk_22artcraft_launcher_core8protocol12VersionTrackEINtNtNtNtCsaHfKWZq67oM_4core4iter6traits7collect12FromIteratorTB19_B1u_EE9from_iterINtNtNtB2F_8adapters3map3MapINtNtB3Y_6filter6FilterINtNtNtB2H_5slice4iter4IterNtNtB1y_7catalog8CraftAppENCNvXsc_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB5H_13NativeBackendNtB1w_7Backend4sends5_0ENCB5B_s6_0EEB5J_"
+          },
+          {
+            "from": "0x10015ece4",
+            "function": "__RINvXs1o_NtNtNtCsknDr5v74dwp_5alloc11collections5btree3mapINtB7_8BTreeMapNtNtCslElat0oqjV8_3std4path7PathBufRNtNtCs5TT4OuJAaZR_24artcraft_launcher_native19nightly_transaction4NodeEINtNtNtNtCsaHfKWZq67oM_4core4iter6traits7collect12FromIteratorTB19_B1I_EE9from_iterINtNtNtB2Z_8adapters3map3MapINtNtNtB31_5slice4iter4IterB1J_ENCNvMs1_B1L_NtB1L_11Preparation4seals_0EEB1N_"
+          }
+        ],
+        "section": "__const",
+        "text": "The nightly profile needs an absolute private data folder.linux-x86_64.AppImagelinux-x86_64.pkg.tar.zstlinux-x86_64.flatpaklinux-x86_64-nightly.tar.gzwindows-x86_64-nightly.zipmacos-aarch64-nightly.zipThe saved copy is not a valid nightly installation.The saved copy is not a private nightly portable installation.nightly-v1--profile-rootThe nightly profile path cannot be passed losslessly to the app.The nightly has no exact version.The nightly package format is unsupported on this platform.The nightly payload does not match its source-owned target and exact release.Nightly storage changed identity; recovery was retained without adopting its replacement.An unsealed Nightly preparation slot was preserved. Its ownership cannot be reconstructed safely.An unsealed Nightly preparation slot with content was preserved. Its ownership cannot be reconstructed safely.The empty Nightly journal is not a regular file; it was preserved..nightly-manifest-v1.lockThe private Nightly manifest is too large.The private Nightly record changed during this operation; recovery was retained.The Nightly preparation changed identity; its replacement was preserved.The Nightly journal disappeared.The Nightly preparation disappeared before cleanup completed; recovery was preserved.The private Nightly record disagrees with its journal; no files were changed.The Nightly manifest changed after cleanup; the journal was preserved.The Nightly ownership log has duplicate or excessive entries.The Nightly journal has an invalid phase; recovery was preserved.The Nightly recovery journal belongs to different storage; it was preserved.The Nightly journal has no ownership header.https://api.github.com/repos/storytold/photocraft/releases?per_page=100The nightly test transport refuses requests outside the fixed PhotoCraft release.The nightly test transport refuses an unsafe tag or asset path.assertion failed: idx < CAPACITYassertion failed: edge.height == self.height - 1<>&'A Nightly operation needs one child name.A Nightly transaction path is unsafe.A Nightly path is not textual.this picture isn't publishedthe answer isn't a JPEG picturethe picture's dimensions are too large0.20.5ArtCraft-Launcher/SelfUpdate-archs/usr/bin/lipoThe nightly bundle is not the source-owned aarch64 target.The nightly executable path cannot be checked losslessly.The nightly ZIP contains a link or special file.The nightly ZIP has too many entries.The nightly archive contains an unsafe path or alias.The nightly archive contains a non-textual path.The nightly archive contains an unexpected executable notice or resource.The nightly record contains colliding files.Missing recorded parent.The nightly record does not own this program location.The nightly AppImage is not executable.The nightly AppImage record does not own this program location.A protected storage path has no existing ancestor.A protected storage path contains a dangling alias.A protected storage path is not absolute and unambiguous.The nightly GUI program is not executable.This nightly adapter is not available on the current platform.No home directory is available for the nightly isolation check.The nightly data folder has no stable namespace owner.The stable ownership record grew beyond its check limit.The stable ownership record is too large to check safely.CFBundleIdentifierCFBundleExecutableCFBundleDocumentTypesThe nightly bundle identity, full version or association policy does not match.The nightly bundle has no plist dictionary.The nightly Info.plist grew beyond its check limit.The nightly Info.plist is too large to check safely.Library/CachesLibrary/PreferencesLibrary/Saved Application StateLibrary/WebKitLibrary/HTTPStoragesApplications/ApplicationsLibrary/Application SupportThe authenticated Nightly archive changed before replacement; the installed copy was left unchanged.The nightly AppImage layout must contain only its single private executable.The nightly archive is missing its source-owned GUI executable.The nightly archive is missing the program its launcher script starts.The nightly archive is missing its declared ba"
+      },
+      {
+        "address": "0x101a77b1a",
+        "references": [
+          {
+            "from": "0x1001f366c",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native4pins14prepare_folder"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::pins"
+      },
+      {
+        "address": "0x101a77b4c",
+        "references": [
+          {
+            "from": "0x100218d14",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process8open_app"
+          }
+        ],
+        "section": "__const",
+        "text": "--argsai.storyteller.artcraft-launcher"
+      },
+      {
+        "address": "0x101a77cbf",
+        "references": [
+          {
+            "from": "0x1001f49ac",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native5login5agent"
+          }
+        ],
+        "section": "__const",
+        "text": "Library/LaunchAgents"
+      },
+      {
+        "address": "0x101a77cef",
+        "references": [
+          {
+            "from": "0x1001f6e80",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native5proxy4pick"
+          },
+          {
+            "from": "0x1001f6fb0",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native5proxy4pick"
+          },
+          {
+            "from": "0x1001f723c",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native5proxy4pick"
+          },
+          {
+            "from": "0x1001f735c",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native5proxy4pick"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::proxy--proxy"
+      },
+      {
+        "address": "0x101a77e17",
+        "references": [
+          {
+            "from": "0x1001f7c74",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native6agents10set_client"
+          },
+          {
+            "from": "0x1001f8aac",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native6agents11set_enabled"
+          }
+        ],
+        "section": "__const",
+        "text": "launcher"
+      },
+      {
+        "address": "0x101a77e6b",
+        "references": [
+          {
+            "from": "0x1001fa158",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native6agents14locate_gateway"
+          }
+        ],
+        "section": "__const",
+        "text": "ARTCRAFT_LAUNCHER_GATEWAY_PATH"
+      },
+      {
+        "address": "0x101a77ead",
+        "references": [
+          {
+            "from": "0x100185844",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          },
+          {
+            "from": "0x1001858dc",
+            "function": "__RNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB7_13NativeBackend5checks0_0B9_"
+          }
+        ],
+        "section": "__const",
+        "text": "ARTCRAFT_LAUNCHER_FEED_URL"
+      },
+      {
+        "address": "0x101a77eec",
+        "references": [
+          {
+            "from": "0x10017a268",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend21prepare_job_expectings1_00Bb_"
+          }
+        ],
+        "section": "__const",
+        "text": "No current catalog candidate was selected. Refresh before ins"
+      },
+      {
+        "address": "0x101a780b6",
+        "references": [
+          {
+            "from": "0x100178f98",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend15update_launchers_0s_0Bb_"
+          }
+        ],
+        "section": "__const",
+        "text": ",ArtCraft Launcher didn't restart to update: "
+      },
+      {
+        "address": "0x101a781a3",
+        "references": [
+          {
+            "from": "0x10017d578",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend21prepare_job_expectings1_00Bb_"
+          }
+        ],
+        "section": "__const",
+        "text": "g was downloaded."
+      },
+      {
+        "address": "0x101a781ee",
+        "references": [
+          {
+            "from": "0x10017d5f8",
+            "function": "__RNCNCNvMs7_NtCs5TT4OuJAaZR_24artcraft_launcher_native7backendNtB9_13NativeBackend21prepare_job_expectings1_00Bb_"
+          }
+        ],
+        "section": "__const",
+        "text": "The verified package differs from the selected catalog package. "
+      },
+      {
+        "address": "0x101a782a6",
+        "references": [
+          {
+            "from": "0x100203b90",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend22listed_nightly_package"
+          }
+        ],
+        "section": "__const",
+        "text": "The catalog has no compatible separate-profile package for this system. Refresh before installing."
+      },
+      {
+        "address": "0x101a78308",
+        "references": [
+          {
+            "from": "0x100203b40",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend22listed_nightly_package"
+          }
+        ],
+        "section": "__const",
+        "text": "The selected catalog package is unavailable. Refresh before ins"
+      },
+      {
+        "address": "0x101a7834f",
+        "references": [
+          {
+            "from": "0x100203fac",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend22nightly_selection_impl"
+          }
+        ],
+        "section": "__const",
+        "text": "The Developer Builds catalog selection is stale or unavailable. "
+      },
+      {
+        "address": "0x101a783a9",
+        "references": [
+          {
+            "from": "0x1002042d4",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend22nightly_selection_impl"
+          }
+        ],
+        "section": "__const",
+        "text": "No current signed catalog build is available. Refresh before ins"
+      },
+      {
+        "address": "0x101a783f1",
+        "references": [
+          {
+            "from": "0x1002043e8",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend22nightly_selection_impl"
+          }
+        ],
+        "section": "__const",
+        "text": "Verification of this Developer Build is waiting for the server’s retry deadline. Refreshing the catalog does not bypass that wait."
+      },
+      {
+        "address": "0x101a78475",
+        "references": [
+          {
+            "from": "0x100204278",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend22nightly_selection_impl"
+          }
+        ],
+        "section": "__const",
+        "text": "The cached Developer Build does not match the last catalog check"
+      },
+      {
+        "address": "0x101a784d1",
+        "references": [
+          {
+            "from": "0x100204ce8",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend22publish_nightly_result"
+          }
+        ],
+        "section": "__const",
+        "text": "The signed catalog omission expi"
+      },
+      {
+        "address": "0x101a786e2",
+        "references": [
+          {
+            "from": "0x10021c394",
+            "function": "__RNvNtNtCs5TT4OuJAaZR_24artcraft_launcher_native7install5macos11install_dmg"
+          }
+        ],
+        "section": "__const",
+        "text": ".artcraft-launcher-"
+      },
+      {
+        "address": "0x101a786f5",
+        "references": [
+          {
+            "from": "0x10020dee8",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          },
+          {
+            "from": "0x10020e20c",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          },
+          {
+            "from": "0x10020e344",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          },
+          {
+            "from": "0x10020eb64",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          },
+          {
+            "from": "0x10020ecb4",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          },
+          {
+            "from": "0x10020ed88",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::install"
+      },
+      {
+        "address": "0x101a787ba",
+        "references": [
+          {
+            "from": "0x10020d988",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          }
+        ],
+        "section": "__const",
+        "text": "/releases/download/"
+      },
+      {
+        "address": "0x101a788b6",
+        "references": [
+          {
+            "from": "0x10020e920",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7install23install_at_with_profile"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft Launcher has no macOS signing team recorded for this ap"
+      },
+      {
+        "address": "0x101a78acd",
+        "references": [
+          {
+            "from": "0x10017ff84",
+            "function": "__RNCNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend5sweep00B7_"
+          }
+        ],
+        "section": "__const",
+        "text": "catalog release."
+      },
+      {
+        "address": "0x101a78bdd",
+        "references": [
+          {
+            "from": "0x10017f2ec",
+            "function": "__RNCNCNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7backend5sweep00B7_"
+          }
+        ],
+        "section": "__const",
+        "text": "catalog release."
+      },
+      {
+        "address": "0x101a78c33",
+        "references": [
+          {
+            "from": "0x1002121f8",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7notices4load"
+          }
+        ],
+        "section": "__const",
+        "text": "launcher-announcements.json"
+      },
+      {
+        "address": "0x101a78c4e",
+        "references": [
+          {
+            "from": "0x100211f48",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7notices4load"
+          }
+        ],
+        "section": "__const",
+        "text": "https://getartcraft.com/launcher-announcements.toml"
+      },
+      {
+        "address": "0x101a78c9d",
+        "references": [
+          {
+            "from": "0x100211f80",
+            "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7notices4load"
+          }
+        ],
+        "section": "__const",
+        "text": "https://getartcraft.com/launcher-announcements.toml.sig"
+      },
+      {
+        "address": "0x101a79146",
+        "references": [
+          {
+            "from": "0x10021d534",
+            "function": "__RNvXNtCs5TT4OuJAaZR_24artcraft_launcher_native19nightly_transactionNtB2_9LockGuardNtNtNtCsaHfKWZq67oM_4core3ops4drop4Drop4drop"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft_launcher_native::nightly_transaction"
+      },
+      {
+        "address": "0x101a79d50",
+        "references": [
+          {
+            "from": "0x100294e8c",
+            "function": "__RNSNvYNCINvNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui5sheet5panelNCNvMNtBb_15settings_dialogNtNtBb_3app10LauncherUi16settings_updates0E0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTQNtNtCs4B6u9E2ocCr_4egui2ui2UiEE9call_once6vtableBb_"
+          }
+        ],
+        "section": "__const",
+        "text": "Launcher version"
+      },
+      {
+        "address": "0x101a79da0",
+        "references": [
+          {
+            "from": "0x1002dfb98",
+            "function": "__RNvMs0_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui5viewsNtNtB7_3app10LauncherUi10actions_in"
+          }
+        ],
+        "section": "__const",
+        "text": "Discard download"
+      },
+      {
+        "address": "0x101a7a17a",
+        "references": [
+          {
+            "from": "0x1002aac20",
+            "function": "__RNSNvYNCNCNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtBd_10LauncherUi2uis3_0s0_0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTQNtNtCs4B6u9E2ocCr_4egui2ui2UiEE9call_once6vtableBf_"
+          },
+          {
+            "from": "0x1002aac24",
+            "function": "__RNSNvYNCNCNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtBd_10LauncherUi2uis3_0s0_0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTQNtNtCs4B6u9E2ocCr_4egui2ui2UiEE9call_once6vtableBf_"
+          }
+        ],
+        "section": "__const",
+        "text": "font-catalog-watch"
+      },
+      {
+        "address": "0x101a7a2ec",
+        "references": [
+          {
+            "from": "0x1002d2f80",
+            "function": "__RNvMNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui5fontsNtB2_8FontsTab9panel_mut"
+          },
+          {
+            "from": "0x1002d2f84",
+            "function": "__RNvMNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui5fontsNtB2_8FontsTab9panel_mut"
+          }
+        ],
+        "section": "__const",
+        "text": "hide_download_note"
+      },
+      {
+        "address": "0x101a7a4a6",
+        "references": [
+          {
+            "from": "0x1002771a8",
+            "function": "__RNCNCNvMNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui15settings_dialogNtNtB8_3app10LauncherUi15settings_dialogs0_00B8_"
+          },
+          {
+            "from": "0x1002b5ed4",
+            "function": "__RNSNvYNCNvMNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui7dialogsNtNtBb_3app10LauncherUi7dialogss4_0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTQNtNtCs4B6u9E2ocCr_4egui2ui2UiEE9call_once6vtableBb_"
+          }
+        ],
+        "section": "__const",
+        "text": "Quit ArtCraft Launcher"
+      },
+      {
+        "address": "0x101a7a4cb",
+        "references": [
+          {
+            "from": "0x1002787f0",
+            "function": "__RNCNvMNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui15settings_dialogNtNtB6_3app10LauncherUi17settings_contents0B6_"
+          },
+          {
+            "from": "0x100294fb0",
+            "function": "__RNSNvYNCINvNtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui5sheet5panelNCNvMNtBb_15settings_dialogNtNtBb_3app10LauncherUi16settings_updates0E0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTQNtNtCs4B6u9E2ocCr_4egui2ui2UiEE9call_once6vtableBb_"
+          },
+          {
+            "from": "0x1002be4a8",
+            "function": "__RNSNvYNCNvMs0_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui5viewsNtNtBe_3app10LauncherUi14banner_actions0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTQNtNtCs4B6u9E2ocCr_4egui2ui2UiEE9call_once6vtableBe_"
+          },
+          {
+            "from": "0x1002be4ac",
+            "function": "__RNSNvYNCNvMs0_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui5viewsNtNtBe_3app10LauncherUi14banner_actions0INtNtNtCsaHfKWZq67oM_4core3ops8function6FnOnceTQNtNtCs4B6u9E2ocCr_4egui2ui2UiEE9call_once6vtableBe_"
+          },
+          {
+            "from": "0x1002f6964",
+            "function": "__RNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtB4_10LauncherUi20trigger_auto_updates"
+          },
+          {
+            "from": "0x1002f6968",
+            "function": "__RNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtB4_10LauncherUi20trigger_auto_updates"
+          },
+          {
+            "from": "0x1002ffb7c",
+            "function": "__RNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtB4_10LauncherUi3new"
+          },
+          {
+            "from": "0x1002ffe9c",
+            "function": "__RNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtB4_10LauncherUi3new"
+          }
+        ],
+        "section": "__const",
+        "text": "artcraft-launcher"
+      },
+      {
+        "address": "0x101a7a4dc",
+        "references": [
+          {
+            "from": "0x1002ffb84",
+            "function": "__RNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtB4_10LauncherUi3new"
+          },
+          {
+            "from": "0x1002fff0c",
+            "function": "__RNvMs_NtCs9cTNBFHpkSW_25artcraft_launcher_ui_egui3appNtB4_10LauncherUi3new"
+          }
+        ],
+        "section": "__const",
+        "text": "ArtCraft LauncherInstalls and updates the Craft App Suitestorytold/craft-launcher"
+      }
+    ],
+    "total": 235
+  },
+  "summary": "235 strings match \"Download|Open App|Launch|catalog|artcraft.ai\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "partial",
+    "examined": 100,
+    "total": 235,
+    "next_offset": 100
+  },
+  "locations": [],
+  "links": []
+}

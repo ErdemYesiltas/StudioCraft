@@ -1,0 +1,72 @@
+{
+  "id": "ev_2f66e15b8c0bcb08cc5220b413a37f9f8a0a1d414d0cb6984a81f81968f57f8e",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "fc6e753ea6f0993309147fce73545f3b7092ffee7000abfdda0467b842e727a0",
+    "name": "ArtCraft Launcher"
+  },
+  "operation": "native_function_pseudocode",
+  "params": {
+    "function": "0x100218d14"
+  },
+  "result": {
+    "calls": [
+      "__RNvMs_NtNtNtNtCslElat0oqjV8_3std3sys7process4unix6commonNtB4_7Command3arg",
+      "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process14spawn_detached",
+      "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process6opener"
+    ],
+    "engine": "clean-room lifter",
+    "entry": "0x100218c60",
+    "function": "__RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process8open_app",
+    "gotos": 0,
+    "inline_asm": 1,
+    "pseudo_code": "int64_t __RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process8open_app(int64_t x0, int64_t x1, int64_t x2, int64_t x3)\n{\n    stack_40[0] = x28; stack_40[1] = x27;\n    stack_10[0] = x22; stack_10[1] = x21;\n    stack_20[0] = x20; stack_20[1] = x19;\n    x21 = xzr;\n    x20 = xzr;\n    x19 = xzr;\n    x22 = sp + 0xd0;\n    __RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process6opener(sp + 0xf0, xzr, xzr);\n    0 = *(void*)(x22 + 0x28);\n    *(void*)(x22) = 0;\n    x8 = stack_f0;\n    x9 = stack_108;\n    stack_e0 = x9;\n    xzr = x8 + 1;\n    if (xzr == 0) {\n        0 = *(void*)(x22);\n        *(void*)(x19) = 0;\n        x8 = stack_e0;\n        *(void*)(x19 + 16) = x8;\n    } else {\n        0 = *(void*)(x22 + 0xc0)[0]; 0 = *(void*)(x22 + 0xc0)[1];\n        stack_a8 = 0;\n        stack_b8 = 0;\n        x9 = stack_1b0;\n        stack_c8 = x9;\n        0 = *(void*)(x22 + 0x80)[0]; 0 = *(void*)(x22 + 0x80)[1];\n        stack_68 = 0;\n        stack_78 = 0;\n        0 = *(void*)(x22 + 0xa0)[0]; 0 = *(void*)(x22 + 0xa0)[1];\n        stack_88 = 0;\n        stack_98 = 0;\n        0 = *(void*)(x22 + 0x40)[0]; 0 = *(void*)(x22 + 0x40)[1];\n        stack_28 = 0;\n        stack_38 = 0;\n        0 = *(void*)(x22 + 0x60)[0]; 0 = *(void*)(x22 + 0x60)[1];\n        stack_48 = 0;\n        stack_58 = 0;\n        0 = *(void*)(x22);\n        stack_10 = 0;\n        x9 = stack_e0;\n        stack_20 = x9;\n        stack_8 = x8;\n        if (x21 != 0) {\n            __RNvMs_NtNtNtNtCslElat0oqjV8_3std3sys7process4unix6commonNtB4_7Command3arg(sp + 8, \"--argsai.storyteller.artcraft-launcher\", 6);\n            x8 = x21 + x21;\n            __asm(\"lsl x21, x8, #0x3\");\n            x20 += 16;\n            while (true) {\n                x1 = *(void*)(x20 - 8)[0]; x2 = *(void*)(x20 - 8)[1];\n                __RNvMs_NtNtNtNtCslElat0oqjV8_3std3sys7process4unix6commonNtB4_7Command3arg(sp + 8);\n                x20 += 0x18;\n                x21 -= 0x18;\n                if (x21 == 0) break;\n            }\n        }\n        x8 = stack_c8;\n        stack_1b0 = x8;\n        0 = stack_88;\n        0 = stack_98;\n        *(void*)(x22 + 0xa0)[0] = 0; *(void*)(x22 + 0xa0)[1] = 0;\n        0 = stack_a8;\n        0 = stack_b8;\n        *(void*)(x22 + 0xc0)[0] = 0; *(void*)(x22 + 0xc0)[1] = 0;\n        0 = stack_48;\n        0 = stack_58;\n        *(void*)(x22 + 0x60)[0] = 0; *(void*)(x22 + 0x60)[1] = 0;\n        0 = stack_68;\n        0 = stack_78;\n        *(void*)(x22 + 0x80)[0] = 0; *(void*)(x22 + 0x80)[1] = 0;\n        0 = stack_8;\n        0 = stack_18;\n        *(void*)(x22 + 0x20)[0] = 0; *(void*)(x22 + 0x20)[1] = 0;\n        0 = stack_28;\n        0 = stack_38;\n        *(void*)(x22 + 0x40)[0] = 0; *(void*)(x22 + 0x40)[1] = 0;\n        x8 = xzr;\n        __RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process14spawn_detached(sp + 0xf0);\n    }\n    x20 = stack_20[0]; x19 = stack_20[1];\n    x22 = stack_10[0]; x21 = stack_10[1];\n    x28 = stack_0[0]; x27 = stack_0[1];\n    return x0;\n}\n",
+    "signature": "int64_t __RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process8open_app(int64_t x0, int64_t x1, int64_t x2, int64_t x3)",
+    "strings": [
+      "--argsai.storyteller.artcraft-launcher"
+    ],
+    "structured": true
+  },
+  "summary": "Pseudo-C for __RNvNtCs5TT4OuJAaZR_24artcraft_launcher_native7process8open_app (85 lines).",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "register_level",
+      "message": "variables are machine registers and stack slots; types are not recovered"
+    },
+    {
+      "code": "calling_convention_assumed",
+      "message": "call arguments follow the usual arm64 convention and may be wrong for unusual functions"
+    },
+    {
+      "code": "conditions_from_flags",
+      "message": "branch conditions are rebuilt from the last compare and may be approximate"
+    },
+    {
+      "code": "inline_asm",
+      "message": "1 instructions have no C rule and are shown as __asm(...)"
+    },
+    {
+      "code": "deep_engine_unavailable",
+      "message": "Ghidra couldn't open this program (could not start Ghidra: this Ghidra has no decompiler program for this computer, which its public downloads leave out on macOS. Build it once by running `./gradlew buildNatives` in /Users/erdemaperion/Library/Application Support/craft-anything/engines/ghidra/ghidra_12.1.4_PUBLIC/support/gradle). So this came from the built-in decompiler, which is less exact."
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x100218c60"
+    }
+  ],
+  "links": [],
+  "carries_target_content": true
+}

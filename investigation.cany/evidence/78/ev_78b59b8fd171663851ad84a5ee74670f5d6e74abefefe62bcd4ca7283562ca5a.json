@@ -1,0 +1,87 @@
+{
+  "id": "ev_78b59b8fd171663851ad84a5ee74670f5d6e74abefefe62bcd4ca7283562ca5a",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "fc6e753ea6f0993309147fce73545f3b7092ffee7000abfdda0467b842e727a0",
+    "name": "ArtCraft Launcher"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 40,
+    "mode": "regex",
+    "offset": 0,
+    "pattern": "launch_installed|install_app|download_release|app_catalog|Launch failed|Installed Apps|workspaces|embed"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x101ecee36",
+        "references": [
+          {
+            "from": "0x100812c70",
+            "function": "__RNvMs0_NtNtCscjQX5iHFP9t_9craft_svg4tree4drawNtB5_4Walk4path"
+          },
+          {
+            "from": "0x100813bb0",
+            "function": "__RNvMs0_NtNtCscjQX5iHFP9t_9craft_svg4tree4drawNtB5_4Walk5group"
+          },
+          {
+            "from": "0x100813cfc",
+            "function": "__RNvMs0_NtNtCscjQX5iHFP9t_9craft_svg4tree4drawNtB5_4Walk5group"
+          },
+          {
+            "from": "0x100813e3c",
+            "function": "__RNvMs0_NtNtCscjQX5iHFP9t_9craft_svg4tree4drawNtB5_4Walk5image"
+          }
+        ],
+        "section": "__const",
+        "text": "embedded SVG images are nested too deeply"
+      },
+      {
+        "address": "0x101ecef1b",
+        "references": [
+          {
+            "from": "0x100813ee8",
+            "function": "__RNvMs0_NtNtCscjQX5iHFP9t_9craft_svg4tree4drawNtB5_4Walk5image"
+          },
+          {
+            "from": "0x100813eec",
+            "function": "__RNvMs0_NtNtCscjQX5iHFP9t_9craft_svg4tree4drawNtB5_4Walk5image"
+          }
+        ],
+        "section": "__const",
+        "text": "an embedded S"
+      },
+      {
+        "address": "0x102231560",
+        "references": [],
+        "section": "__cstring",
+        "text": "%: reserved or embedded twice; skipped"
+      }
+    ],
+    "total": 3
+  },
+  "summary": "3 strings match \"launch_installed|install_app|download_release|app_catalog|Launch failed|Installed Apps|workspaces|embed\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 3,
+    "total": 3
+  },
+  "locations": [],
+  "links": []
+}

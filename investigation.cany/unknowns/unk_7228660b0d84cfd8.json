@@ -1,0 +1,17 @@
+{
+  "id": "unk_7228660b0d84cfd8",
+  "revision": 3,
+  "question": "Başlatıcının güncel görünümü neye benziyor?",
+  "severity": "low",
+  "domain": "visual",
+  "status": "blocked",
+  "probes": [
+    "Statik çekimde pencere resmi yok; özgün pencereye ait karşılaştırmayı dene.",
+    "Kaydedilmiş düzen bir kart ızgarası gösteriyor; StudioCraft için özgün koyu tema kullan."
+  ],
+  "evidence_for": [
+    "ev_92eee911a8970b02c20d9fe9275eea0a583323a12fa440fe94638ddba747325f"
+  ],
+  "evidence_against": [],
+  "resolution": "No original screenshot is present in the project's capture or reference folders. The request to capture the installed original launcher window was denied by this session's approval policy. Missing Cargo also prevents producing the StudioCraft screenshot, so the visual comparison remains unverified."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "unk_81823be7fca3544b",
+  "revision": 2,
+  "question": "Hangi Craft uygulamaları StudioCraft içinde tam işlevli bir görünüm sunabiliyor?",
+  "severity": "critical",
+  "domain": "integration",
+  "status": "open",
+  "probes": [
+    "Üreticinin stüdyo entegrasyon sözleşmesini veya gömülebilir giriş noktasını alın.",
+    "Bu bilgi gelene kadar uyumlu web araçları sekmede, yerel Mac uygulamaları kendi penceresinde açılır."
+  ],
+  "evidence_for": [
+    "ev_2f66e15b8c0bcb08cc5220b413a37f9f8a0a1d414d0cb6984a81f81968f57f8e"
+  ],
+  "evidence_against": [],
+  "resolution": "The observed launcher uses the system opener in a detached process. StudioCraft hosts compatible web tools inside tabs and delegates native Mac apps to the system opener. No app-specific embedding contract was verified."
+}

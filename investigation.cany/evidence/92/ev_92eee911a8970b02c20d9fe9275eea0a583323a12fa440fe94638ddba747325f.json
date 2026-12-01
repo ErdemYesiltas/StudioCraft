@@ -1,0 +1,51 @@
+{
+  "id": "ev_92eee911a8970b02c20d9fe9275eea0a583323a12fa440fe94638ddba747325f",
+  "subject": {
+    "kind": "directory",
+    "sha256": "e58f31a54c4904a29f02b4564a837d2eef70a24445ef2f595ff200c8391773e2",
+    "name": "ArtCraft Launcher.app"
+  },
+  "operation": "core_target_triage",
+  "params": {
+    "path": "/Applications/ArtCraft Launcher.app"
+  },
+  "result": {
+    "description": "A folder",
+    "kind": "directory",
+    "next_steps": [
+      {
+        "tool": "core_archive_show",
+        "why": "inventory the folder"
+      },
+      {
+        "tool": "core_target_triage",
+        "why": "triage the main executable inside it by path"
+      }
+    ],
+    "plain_english": "ArtCraft Launcher.app is a folder (an app bundle, an unpacked app or a project).",
+    "recommended_toolsets": [
+      "core"
+    ],
+    "size": 0
+  },
+  "summary": "ArtCraft Launcher.app is a folder (an app bundle, an unpacked app or a project).",
+  "confidence": "inferred",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "detected_by_content",
+      "message": "the kind is detected from the first bytes and, to break ties, the file name"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [],
+  "links": []
+}

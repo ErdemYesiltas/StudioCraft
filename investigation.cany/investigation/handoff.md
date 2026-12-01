@@ -1,0 +1,3 @@
+# Handoff
+
+Check 8: reran the app build and rebuild_check. Both stopped before compilation because Cargo is unavailable. Searched additional local cache and shared directories without finding a usable toolchain, and the official Rust distribution host still cannot resolve in this session. Craft Anything's installer was previously rejected by automatic approval review. No app files were edited. A full build, window capture and visual comparison with ArtCraft Launcher, and full in-tab functionality for individual Craft apps remain unverified. The existing evidence supports only the current design's distinction between embedded web tools and native apps opened by macOS.

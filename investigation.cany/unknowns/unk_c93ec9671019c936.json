@@ -1,0 +1,15 @@
+{
+  "id": "unk_c93ec9671019c936",
+  "revision": 3,
+  "question": "Rust derlemesi ve pencere yakalama bu ortamda doğrulanabilir mi?",
+  "severity": "high",
+  "domain": "build",
+  "status": "blocked",
+  "probes": [
+    "Cargo ve önbelleğe alınmış bağımlılıkları ara, proje derlemesini ve Craft Anything karşılaştırmasını dene.",
+    "Derleyici yoksa Rust ve egui teslimini koru ve çalıştırma sonucunu doğrulanmamış olarak kaydet."
+  ],
+  "evidence_for": [],
+  "evidence_against": [],
+  "resolution": "The app build and Craft Anything rebuild check both stop before compilation because Cargo is unavailable. Craft Anything's engine list confirms Rust is missing. The engine installation call was denied by this session's approval policy, and this shell could not resolve the official Rust distribution or crate registry. The Objective-C WebKit component independently compiled and linked for arm64. Full app build, execution, and screenshot remain unverified."
+}

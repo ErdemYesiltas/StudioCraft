@@ -1,0 +1,120 @@
+{
+  "id": "ev_e4ce69f5efb51c454ffeeaaf5994410803686d9987f672de965265ca8c181d90",
+  "subject": {
+    "kind": "mach-o-fat",
+    "sha256": "fc6e753ea6f0993309147fce73545f3b7092ffee7000abfdda0467b842e727a0",
+    "name": "ArtCraft Launcher"
+  },
+  "operation": "core_target_triage",
+  "params": {
+    "path": "/Applications/ArtCraft Launcher.app/Contents/MacOS/ArtCraft Launcher"
+  },
+  "result": {
+    "architecture": "arm64",
+    "bits": 64,
+    "dotnet_arch": null,
+    "entry_point": "0x1000afa10",
+    "format": "mach-o",
+    "format_name": "Mach-O (macOS, iOS)",
+    "kind": "executable",
+    "libraries": [
+      "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+      "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+      "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+      "/System/Library/Frameworks/CoreVideo.framework/Versions/A/CoreVideo",
+      "/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/usr/lib/libSystem.B.dylib",
+      "/usr/lib/libobjc.A.dylib",
+      "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+      "/System/Library/Frameworks/Metal.framework/Versions/A/Metal",
+      "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+      "/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/usr/lib/libiconv.2.dylib",
+      "/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync",
+      "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+    ],
+    "next_steps": [
+      {
+        "tool": "core_overview_show",
+        "why": "a one-page summary: sections, imports, counts"
+      },
+      {
+        "tool": "native_functions_list",
+        "why": "every function we found"
+      },
+      {
+        "tool": "native_strings_find",
+        "why": "find text the program shows or uses"
+      },
+      {
+        "tool": "native_function_study",
+        "why": "a full dossier on one function (start with main or the entry point)"
+      },
+      {
+        "tool": "core_feature_find",
+        "why": "follow a word you see in the app to the code behind it"
+      },
+      {
+        "tool": "apple_objc_classes_list",
+        "why": "Objective-C classes and their methods"
+      },
+      {
+        "tool": "apple_macho_show",
+        "why": "load commands, linked libraries, code signature"
+      }
+    ],
+    "operating_system": "Mac",
+    "plain_english": "ArtCraft Launcher is a program for Mac, built for arm64 (64-bit). It looks like it was made with Rust.",
+    "recommended_toolsets": [
+      "core",
+      "native",
+      "apple"
+    ],
+    "stripped": false,
+    "symbol_table_stripped": false,
+    "toolchain_hints": [
+      {
+        "category": "language",
+        "evidence": "symbol __RNvCs6dWlJzLIJ2Z_7___rustc17rust_begin_unwind",
+        "id": "rust",
+        "label": "Rust",
+        "strength": "strong"
+      },
+      {
+        "category": "language",
+        "evidence": "Objective-C metadata sections",
+        "id": "objc",
+        "label": "Objective-C",
+        "strength": "strong"
+      }
+    ]
+  },
+  "summary": "ArtCraft Launcher is a program for Mac, built for arm64 (64-bit). It looks like it was made with Rust.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.6.1",
+    "host": "macos-aarch64"
+  },
+  "limitations": [
+    {
+      "code": "heuristic_hints",
+      "message": "toolchain and packer hints come from markers that can be faked or borrowed"
+    }
+  ],
+  "coverage": {
+    "status": "unknown"
+  },
+  "locations": [
+    {
+      "kind": "address",
+      "value": "0x1000afa10",
+      "label": "entry point"
+    }
+  ],
+  "links": []
+}
